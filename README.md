@@ -13,6 +13,13 @@ Chat bot for Mushu. Automated `!eng` command. If a chat message is not in Englis
 | `!botshu reset {username}` | Reset strikes for the given user.       |
 | `!botshu count {username}` | See the number of strikes of the user.  |
 | `!botshu setmessage {msg}` | Customize the offline message.          |
+| `!botshu setcommand {name} {response}` | Create or replace a custom command. |
+| `!botshu deletecommand {name}` | Delete a custom command. |
+
+For example, `!botshu setcommand !hello Hello everyone!` makes the bot reply
+to `!hello`. Custom commands are shared across the bot's channels and saved in
+`commands.<TWITCH_USER_ID_MUSHU>.json` in the existing Azure Blob container.
+The first edit creates the blob. Disabling the bot keeps the saved commands.
 
 ## Credits
 
